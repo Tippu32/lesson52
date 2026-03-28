@@ -1,0 +1,10 @@
+num=input("Enter number to check :")
+
+if num>50:
+    print("The number is greater than 50")
+    if num%2==0:
+        print("The number is even too")
+    else:
+        print("The number is odd too")
+else:
+    print("The number is less than or equal to 50")
